@@ -47,6 +47,10 @@ If the upload fails, do not re-run the job: it would upload the zips that
 already arrived a second time. Check on extensions.gnome.org which zip is
 already there and upload the missing one by hand.
 
+## Security
+
+Please report vulnerabilities privately, see [SECURITY.md](SECURITY.md).
+
 ## License
 
 GPL-3.0-only, see `LICENSE`. © Dennis Pohlmann
