@@ -20,4 +20,13 @@ export default [
             },
         },
     },
+    {
+        // GNOME 42-44 build uses the old module system
+        files: ['legacy/**/*.js'],
+        languageOptions: {sourceType: 'script'},
+    },
+    {
+        files: ['test/**/*.js'],
+        languageOptions: {globals: globals.node},
+    },
 ];

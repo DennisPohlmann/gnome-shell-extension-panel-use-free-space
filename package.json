@@ -4,7 +4,7 @@
   "scripts": {
     "lint": "eslint .",
     "test": "node --test",
-    "pack": "rm -rf dist && mkdir dist && zip -qX dist/panel-use-free-space@DennisPohlmann.shell-extension.zip extension.js layout.js metadata.json LICENSE"
+    "pack": "sh pack.sh"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
