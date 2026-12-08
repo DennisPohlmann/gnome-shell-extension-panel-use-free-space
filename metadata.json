@@ -2,5 +2,6 @@
   "uuid": "panel-use-free-space@DennisPohlmann",
   "name": "Panel: Use Free Space",
   "description": "Lets the right (and left) side of the top bar use free space instead of truncating items. The center block stays centered as long as it fits and only moves aside when needed.",
+  "url": "https://github.com/DennisPohlmann/gnome-shell-extension-panel-use-free-space",
   "shell-version": ["45", "46", "47", "48", "49", "50", "51"]
 }
