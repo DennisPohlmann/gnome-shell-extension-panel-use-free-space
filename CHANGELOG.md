@@ -1,0 +1,18 @@
+# Changelog
+
+All notable changes to this project are documented in this file. The format
+follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [0.1.0] - 2026-12-08
+
+First release on extensions.gnome.org.
+
+### Added
+
+- Lets the left and right side of the top bar use free space instead of
+  truncating items.
+- Keeps the center block (clock) centered as long as it fits and moves it aside
+  only when a side needs the room.
+- Works with left-to-right and right-to-left layouts.
+- Support for GNOME 45 to 51, and a legacy build for GNOME 42 to 44.
+- Licensed under GPL-3.0-only.

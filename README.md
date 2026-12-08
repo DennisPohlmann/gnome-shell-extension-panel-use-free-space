@@ -48,6 +48,10 @@ If the upload fails, do not re-run the job: it would upload the zips that
 already arrived a second time. Check on extensions.gnome.org which zip is
 already there and upload the missing one by hand.
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
+
 ## Security
 
 Please report vulnerabilities privately, see [SECURITY.md](SECURITY.md).

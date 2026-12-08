@@ -1,6 +1,7 @@
 {
   "uuid": "panel-use-free-space@DennisPohlmann",
   "name": "Panel: Use Free Space",
+  "version-name": "0.1.0",
   "description": "Lets the top bar use its free space instead of cutting off indicators.\n\nFeatures:\n• The right and left side of the top bar get the room they need instead of being truncated\n• The center block (clock) stays centered as long as it fits\n• The center block only moves aside when a side needs the space\n• Works with left-to-right and right-to-left layouts\n• No settings: enable it and the top bar rearranges itself\n\nPlease report bugs on GitHub.",
   "url": "https://github.com/DennisPohlmann/gnome-shell-extension-panel-use-free-space",
   "shell-version": [
