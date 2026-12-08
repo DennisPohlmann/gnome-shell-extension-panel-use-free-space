@@ -6,6 +6,13 @@ Lets the left and right side of the top bar use free space instead of truncating
 items. The center block stays centered as long as it fits and only moves aside
 when a side needs the room.
 
+## Screenshots
+
+Top: without the extension the right side of the top bar is cut off.
+Bottom: with the extension every item is visible and the clock moves aside.
+
+![Top bar without (Off) and with (On) the extension](assets/screenshot.png)
+
 ## Installation
 
 Supported: GNOME 42 to 51, which covers Ubuntu 22.04 (GNOME 42), 24.04 (46),
