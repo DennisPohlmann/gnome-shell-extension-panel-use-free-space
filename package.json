@@ -3,7 +3,8 @@
   "type": "module",
   "scripts": {
     "lint": "eslint .",
-    "test": "node --test"
+    "test": "node --test",
+    "pack": "rm -rf dist && mkdir dist && zip -qX dist/panel-use-free-space@DennisPohlmann.shell-extension.zip extension.js layout.js metadata.json LICENSE"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
