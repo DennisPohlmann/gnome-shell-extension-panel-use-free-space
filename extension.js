@@ -6,9 +6,8 @@ import {Extension} from 'resource:///org/gnome/shell/extensions/extension.js';
 import {computeLayout} from './layout.js';
 
 export default class PanelUseFreeSpace extends Extension {
-    // The panel's vfunc_allocate calls allocate() on its three boxes from JS.
-    // Intercepting those calls per instance works on every GNOME version, unlike
-    // replacing the vfunc, which GJS 1.72 (GNOME 42) never calls.
+    // The panel's vfunc_allocate calls allocate() on its three boxes from JS;
+    // intercepting those calls per instance leaves the panel class untouched.
     enable() {
         const {_leftBox, _centerBox, _rightBox} = Main.panel;
         this._boxes = [_leftBox, _centerBox, _rightBox];
